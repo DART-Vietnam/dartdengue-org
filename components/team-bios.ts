@@ -11,7 +11,7 @@ const bios: bio[] = [
     bio: "Sarah holds a DPhil in Atmospheric Physics from the University of Oxford where she is currently the programme coordinator for the climateprediction.net distributed computing project and deputy course director of the Energy Systems MSc. Her research centres on extreme weather events and their impacts, with a focus on using data driven coupling between meteorological and impact models to answer societally relevant questions across a broad range of sectors including health, hydrology, energy and finance.",
   },
   {
-    title: "Assoc. Prof.",
+    title: "Prof.",
     name: "Sophie Yacoub",
     copi: true,
     alt: "Assoc. Prof. Sophie Yacoub",
@@ -19,7 +19,7 @@ const bios: bio[] = [
     bio: "Sophie is the Dengue Research Group lead at OUCRU-Vietnam, appointed in 2018. She’s a Physician in Infectious Diseases and General Medicine and holds an honorary Consultant appointment at London North West University Healthcare NHS Trust in the UK. She holds a PhD from Imperial College London and an MSc from the London School of Hygiene and Tropical Medicine.",
   },
   {
-    title: "Dr.",
+    title: "Assoc. Prof.",
     name: "Marc Choisy",
     copi: true,
     alt: "Dr. Marc Choisy",
