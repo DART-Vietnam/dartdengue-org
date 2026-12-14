@@ -1,4 +1,4 @@
-import { CameraIcon } from "@heroicons/react/solid";
+import { CameraIcon } from "@heroicons/react/20/solid";
 import Image from "next/image";
 
 export default function About() {
